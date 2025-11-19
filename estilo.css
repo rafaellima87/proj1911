@@ -1,0 +1,102 @@
+body {
+    background-color: black;
+    text-align: center;
+}
+
+.caixa1 {
+    background-color: grey;
+    border: 2px solid black;
+    border-style: solid;
+    padding: 30px;
+    margin: 20px;
+}
+
+.pais1 {
+    background-color: whitesmoke;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid green;
+    border-right: 50px solid red;
+    margin: 20px;
+}
+
+.pais2 {
+    background-color: whitesmoke;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid blue;
+    border-right: 50px solid red;
+    margin: 20px;
+}
+
+.pais3 {
+    background-color: whitesmoke;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid red;
+    border-right: 50px solid red;
+    margin: 20px;
+}
+
+.pais4 {
+    background-color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid green;
+    border-right: 50px solid green;
+    margin: 20px;
+}
+
+.caixa2 {
+    background-color: grey;
+    border: 2px solid black;
+    border-style: solid;
+    padding: 30px;
+    margin: 20px;
+}
+
+.pais5 {
+    background-color: yellow;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid green;
+    border-right: 50px solid green;
+    margin: 20px;
+}
+
+.pais6 {
+    background-color: red;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid white;
+    border-right: 50px solid white;
+    margin: 20px;
+}
+
+
+
+.pais7 {
+    background-color: yellow;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid blue;
+    border-right: 50px solid red;
+    margin: 20px;
+}
+
+.pais8 {
+    background-color: red;
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    border-left: 50px solid green;
+    border-right: 50px solid yellow;
+    margin: 20px;
+}
