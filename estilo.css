@@ -3,110 +3,163 @@ body {
     text-align: center;
 }
 
-.caixa1 {
+p {
+    color: black;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+}
+
+button {
+    background-color: white;
+    color: black;
+    font-size: 20px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.caixa {
     background-color: grey;
     border: 2px solid black;
-    border-style: solid;
     padding: 30px;
     margin: 20px;
+}
+
+.pais1,
+.pais2,
+.pais3,
+.pais4,
+.pais5,
+.pais6,
+.pais7,
+.pais8,
+.pais9,
+.pais10,
+.pais11,
+.pais12 {
+    width: 75px;
+    height: 75px;
+    border-radius: 100%;
+    margin: 20px auto;
 }
 
 .pais1 {
-    background-color: whitesmoke;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid green;
-    border-right: 50px solid red;
-    margin: 20px;
+    background: linear-gradient(
+        to right,
+        green 33%,
+        white 33% 66%,
+        red 66%
+    );
 }
 
+
 .pais2 {
-    background-color: whitesmoke;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid blue;
-    border-right: 50px solid red;
-    margin: 20px;
+    background: linear-gradient(
+        to right,
+        blue 33%,
+        white 33% 66%,
+        red 66%
+    );
 }
 
 .pais3 {
-    background-color: whitesmoke;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid red;
-    border-right: 50px solid red;
-    margin: 20px;
+    background: linear-gradient(
+        to right,
+        red 33%,
+        white 33% 66%,
+        red 66%
+    );
 }
 
 .pais4 {
-    background-color: white;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid green;
-    border-right: 50px solid green;
-    margin: 20px;
-}
-
-.caixa2 {
-    background-color: grey;
-    border: 2px solid black;
-    border-style: solid;
-    padding: 30px;
-    margin: 20px;
+    background: linear-gradient(
+        to right,
+        green 33%,
+        white 33% 66%,
+        green 66%
+    );
 }
 
 .pais5 {
-    background-color: yellow;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid green;
-    border-right: 50px solid green;
-    margin: 20px;
+    background: linear-gradient(
+        to bottom,
+        green 33%,
+        yellow 33% 66%,
+        green 66%
+    );
 }
 
 .pais6 {
-    background-color: red;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid white;
-    border-right: 50px solid white;
-    margin: 20px;
+    background: radial-gradient(
+        circle,
+        red 40%,
+        white 41%
+    );
 }
 
-
-
 .pais7 {
-    background-color: yellow;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid blue;
-    border-right: 50px solid red;
-    margin: 20px;
+    background: linear-gradient(
+        to bottom,
+        yellow 33%,
+        blue 33% 66%,
+        red 66%
+    );
 }
 
 .pais8 {
-    background-color: red;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid green;
-    border-right: 50px solid yellow;
-    margin: 20px;
+    background: linear-gradient(
+        to bottom,
+        #74c0e3 33%,
+        white 33% 66%,
+        #74c0e3 66%
+    );
 }
 
 .pais9 {
-    background-color: black;
-    width: 80px;
-    height: 80px;
-    border-radius: 100%;
-    border-left: 50px solid red;
-    border-right: 50px solid yellow;
-    margin: 20px;
+    background: linear-gradient(
+        to bottom,
+        black 33%,
+        red 33% 66%,
+        yellow 66%
+    );
 }
+
+.pais10 {    
+    border-radius: 100%;
+    margin: 20px auto;
+    background: linear-gradient(
+        to right,
+        green 33%,
+        red 33% 66%,
+        yellow 66%
+    );
+}
+
+.pais11 {
+    border-radius: 100%;
+    margin: 20px auto;
+    background: linear-gradient(
+        to bottom,
+        red 33%,
+        white 33% 66%,
+        blue 66%
+    );
+}
+
+.pais12 {
+    border-radius: 100%;
+    margin: 20px auto;
+    background: linear-gradient(
+        to right,
+        blue 33%,
+        yellow 33% 66%,
+        red 66%
+    );
+}
+
+
+
+
